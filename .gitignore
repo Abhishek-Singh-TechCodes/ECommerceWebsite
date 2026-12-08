@@ -1,0 +1,4 @@
+db.properties
+backend/out/
+*.class
+.DS_Store
